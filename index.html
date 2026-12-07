@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CTG Food - Chittagong er Best Khabar</title>
+  <meta name="description" content="CTG Food: Mezbani theke Fuchka - Sob Ek Jaygay. Demo food delivery website for Chittagong.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home" data-base="">
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Chittagong er Best Khabar, Ekhon Ek Click e</h1>
+        <p>Mezbani theke Fuchka - Sob Ek Jaygay</p>
+        <span class="hero-meta"><svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Chittagong, Bangladesh</span>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="container">
+        <h2 class="section-title">Sob Khabar</h2>
+        <div class="filters" id="filters" role="group" aria-label="Category filter">
+          <button class="chip" type="button" data-cat="All" aria-pressed="true">All</button>
+          <button class="chip" type="button" data-cat="Biryani" aria-pressed="false">Biryani</button>
+          <button class="chip" type="button" data-cat="Snacks" aria-pressed="false">Snacks</button>
+          <button class="chip" type="button" data-cat="Drinks" aria-pressed="false">Drinks</button>
+        </div>
+        <p class="result-note" id="result-note" aria-live="polite"></p>
+        <div class="grid" id="food-grid"></div>
+        <div class="empty" id="empty-state" hidden>
+          <p>Kono khabar paoa jayni. Onno kichu search korun.</p>
+          <p style="margin-top:16px"><button class="btn btn-outline" type="button" id="reset-search">Sob khabar dekhun</button></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/foods.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
